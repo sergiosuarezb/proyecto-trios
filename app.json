@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "8e2e26c4-38d8-460a-9476-e9e15bb397b2"
+      }
+    },
+    "android": {
+      "package": "com.sergiosuarezb.proyectotrios"
+    }
+  }
+}
